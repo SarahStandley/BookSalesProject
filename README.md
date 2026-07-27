@@ -1,3 +1,3 @@
 # BookSalesProject
 An R project exploring machine learning in R, using a book sales dataset.
-Trying to pursue a career in data science without a Masters!
+Created the Master dataset in R to open up the dataset, check for input and output folders and set a seed.
